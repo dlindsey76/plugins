@@ -1,0 +1,44 @@
+# Explicitly track the marketplace manifest — do not add .claude-plugin/ here
+# .claude-plugin/marketplace.json is required for Claude Code to recognise this repo
+
+# Operating system artifacts
+.DS_Store
+Thumbbs.db
+desktop.ini
+
+# Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Secrets — these must NEVER be committed to this repository
+*.env
+.env
+.env.*
+secrets/
+credentials/
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+
+# Node (if using a JSON linter or validator locally)
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Python (if using a validator script locally)
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
+*.orig

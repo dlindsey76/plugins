@@ -1,0 +1,45 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "org-skill-marketplace",
+  "owner": {
+    "name": "Your Organization"
+  },
+  "metadata": {
+    "description": "Internal skill plugin marketplace for Claude Code. Clone this repo and register the local path to access approved plugins.",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "hello-world",
+      "source": "hello-world",
+      "description": "A minimal example plugin with a single skill. Use this as a reference when building your first plugin.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": ["example", "beginner"]
+    },
+    {
+      "name": "code-assistant",
+      "source": "code-assistant",
+      "description": "A single-skill plugin that helps write and explain code snippets on demand.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": ["development", "productivity"]
+    },
+    {
+      "name": "dev-toolkit",
+      "source": "dev-toolkit",
+      "description": "A five-skill developer bundle covering code explanation, test writing, refactoring, documentation generation, and code review.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": ["development", "productivity", "testing", "documentation", "review"]
+    },
+    {
+      "name": "drawio",
+      "source": "drawio",
+      "description": "Integrates the Draw.io MCP App Server so Claude can create, modify, and export Draw.io diagrams conversationally.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "tags": ["diagrams", "visualization", "mcp", "drawio"]
+    }
+  ]
+}

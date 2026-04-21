@@ -1,0 +1,5 @@
+{
+  "name": "hello-world",
+  "description": "A minimal example plugin with a single skill. Use this as a reference when building your first plugin.",
+  "version": "1.0.0"
+}

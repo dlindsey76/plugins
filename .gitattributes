@@ -1,0 +1,23 @@
+# Normalize line endings for cross-platform consistency.
+# Important for Azure Repos where contributors may be on Windows, macOS, and Linux.
+* text=auto eol=lf
+
+# Markdown and config files — always LF
+*.md        text eol=lf
+*.json      text eol=lf
+*.plugin    text eol=lf
+*.yaml      text eol=lf
+*.yml       text eol=lf
+*.sh        text eol=lf
+*.txt       text eol=lf
+.gitignore  text eol=lf
+
+# Binary files — do not touch line endings
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.ico       binary
+*.pdf       binary
+*.zip       binary
+*.tar.gz    binary

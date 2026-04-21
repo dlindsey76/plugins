@@ -1,0 +1,11 @@
+{
+  "name": "drawio",
+  "description": "Integrates the Draw.io MCP App Server so Claude can create, modify, and export Draw.io diagrams conversationally.",
+  "version": "1.0.0",
+  "mcpServers": {
+    "drawio": {
+      "type": "http",
+      "url": "https://mcp.draw.io/mcp"
+    }
+  }
+}

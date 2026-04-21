@@ -1,0 +1,5 @@
+{
+  "name": "code-assistant",
+  "description": "A single-skill plugin that helps write and explain code snippets on demand.",
+  "version": "1.0.0"
+}
